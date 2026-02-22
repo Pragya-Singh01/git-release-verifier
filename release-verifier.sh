@@ -19,7 +19,7 @@ echo "Working tree is clean."
 
 LAST_TAG=$(git describe --tag --abbrev=0 2>/dev/null)
 
-if [[ -z "LAST_TAG" ]]; then
+if [[ -z "$LAST_TAG" ]]; then
   echo "No previous release tag found."
   exit 1
 fi
