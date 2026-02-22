@@ -28,3 +28,6 @@ echo "Last release tag: $LAST_TAG"
 
 echo "Changes since last release:"
 git diff "$LAST_TAG"..HEAD
+
+echo "Release verification complete."
+exit 0
