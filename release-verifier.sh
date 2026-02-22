@@ -25,3 +25,6 @@ if [[ -z "LAST_TAG" ]]; then
 fi
 
 echo "Last release tag: $LAST_TAG"
+
+echo "Changes since last release:"
+git diff "$LAST_TAG"..HEAD
